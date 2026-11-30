@@ -37,6 +37,20 @@ def is_screenshot(path):
 
 categories = []
 apps = []
+suppliers = []
+
+# This is only a cosmetic Mini App role lookup, not authentication.
+# Accept both field names so existing account files continue to work.
+ACCOUNTS = ROOT / "accounts"
+if ACCOUNTS.exists():
+    for account_path in sorted(ACCOUNTS.rglob("*.json")):
+        try:
+            meta = json.loads(account_path.read_text(encoding="utf-8-sig"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        telegram_id = meta.get("telegram_id") or meta.get("telegram_user_id") or ""
+        if telegram_id != "":
+            suppliers.append({"telegram_id": str(telegram_id)})
 
 if CAT.exists():
     for category_dir in sorted(p for p in CAT.iterdir() if p.is_dir()):
@@ -80,8 +94,8 @@ if CAT.exists():
 
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "data" / "catalog.json").write_text(
-    json.dumps({"version": 2, "categories": categories, "apps": apps},
+    json.dumps({"version": 2, "categories": categories, "suppliers": suppliers, "apps": apps},
                ensure_ascii=False, indent=2),
     encoding="utf-8"
 )
-print(f"Готово: {len(categories)} категорий, {len(apps)} приложений")
+print(f"Готово: {len(categories)} категорий, {len(apps)} приложений, {len(suppliers)} ID поставщиков")
