@@ -40,15 +40,32 @@ function openApp(a){current=a;$("name").textContent=a.name;$("short").textConten
  const link=document.createElement("a");link.href=fileUrl;link.download=fileName;link.rel="noopener";
  document.body.append(link);link.click();link.remove();toast("Открыта загрузка APK");
 }
-$("cancel").onclick=()=>$("downloadModal").classList.add("hidden");document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".overlay").classList.add("hidden"));document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>page(b.closest("#supportpage")?"profile":"catalog"));$("q").oninput=()=>{if($("q").value.trim())activeCategory=null;render()};$("clear").onclick=()=>{$("q").value="";render()};$("focus").onclick=()=>$("q").focus();$("home").onclick=()=>{activeCategory=null;page("catalog");$("q").value="";render()};$("tabcat").onclick=()=>{activeCategory=null;$("q").value="";page("catalog");render()};$("tabprofile").onclick=()=>page("profile");$("support").onclick=()=>page("supportpage");$("publish").onclick=()=>window.open("https://t.me/AlaganMarket_Bot","_blank");$("supplier").onclick=()=>$("supplierModal").classList.remove("hidden");$("copy").onclick=()=>toast("Криптоадрес ещё не настроен");function renderProfile(){
+$("cancel").onclick=()=>$("downloadModal").classList.add("hidden");document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".overlay").classList.add("hidden"));document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>page(b.closest("#supportpage")?"profile":"catalog"));$("q").oninput=()=>{if($("q").value.trim())activeCategory=null;render()};$("clear").onclick=()=>{$("q").value="";render()};$("focus").onclick=()=>$("q").focus();$("home").onclick=()=>{activeCategory=null;page("catalog");$("q").value="";render()};$("tabcat").onclick=()=>{activeCategory=null;$("q").value="";page("catalog");render()};$("tabprofile").onclick=()=>page("profile");$("support").onclick=()=>page("supportpage");$("publish").onclick=()=>window.open("https://t.me/AlaganMarket_Bot","_blank");$("supplier").onclick=()=>$("supplierModal").classList.remove("hidden");const cryptoAddress="bc1ql2mhhz9stsq24srequ2ls5erd23m6wudgff20e";
+async function copyCryptoAddress(){
+ try{
+  if(navigator.clipboard?.writeText){
+   await navigator.clipboard.writeText(cryptoAddress);
+  }else{
+   const field=document.createElement("textarea");field.value=cryptoAddress;field.setAttribute("readonly","");field.style.position="fixed";field.style.opacity="0";document.body.append(field);field.select();
+   const copied=document.execCommand("copy");field.remove();if(!copied)throw Error("Clipboard unavailable");
+  }
+  toast("Криптоадрес скопирован");
+ }catch(error){console.warn("Clipboard copy failed",error);toast("Не удалось скопировать адрес")}
+}
+$("copy").onclick=copyCryptoAddress;function renderProfile(){
  const u=tg?.initDataUnsafe?.user;
  const id=u?.id==null?"":String(u.id);
  const isSupplier=Boolean(id&&supplierIds.includes(id));
  if(u){
   $("user").textContent=[u.first_name,u.last_name].filter(Boolean).join(" ")||"Пользователь";
   $("username").textContent=u.username?"@"+u.username:"Telegram";
-  if(u.photo_url){$("avatar").src=u.photo_url;$("navavatar").src=u.photo_url}
  }
+ // Аватар Telegram показываем независимо от наличия записи пользователя в accounts.
+ const userPhoto=u?.photo_url||"assets/branding/default-avatar.png";
+ $("avatar").src=userPhoto;
+ $("navavatar").src=userPhoto;
+ $("avatar").onerror=()=>{$("avatar").src="assets/branding/default-avatar.png"};
+ $("navavatar").onerror=()=>{$("navavatar").src="assets/branding/default-avatar.png"};
  $("profileRole").textContent=isSupplier?"ПОСТАВЩИК":"ПОЛЬЗОВАТЕЛЬ";
  $("profileStatus").textContent=isSupplier?"Поставщик":"Пользователь";
  $("publish").classList.toggle("hidden",!isSupplier);
