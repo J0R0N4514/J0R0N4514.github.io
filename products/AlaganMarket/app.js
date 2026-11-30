@@ -49,7 +49,7 @@ async function copyCryptoAddress(){
    const field=document.createElement("textarea");field.value=cryptoAddress;field.setAttribute("readonly","");field.style.position="fixed";field.style.opacity="0";document.body.append(field);field.select();
    const copied=document.execCommand("copy");field.remove();if(!copied)throw Error("Clipboard unavailable");
   }
-  toast("Криптоадрес скопирован");
+  toast("Адрес кошелька скопирован");
  }catch(error){console.warn("Clipboard copy failed",error);toast("Не удалось скопировать адрес")}
 }
 $("copy").onclick=copyCryptoAddress;function renderProfile(){
