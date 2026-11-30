@@ -2,26 +2,6 @@
   "version": 2,
   "categories": [
     {
-      "name": "#U0418#U0433#U0440#U044b",
-      "icon": "catalog/#U0418#U0433#U0440#U044b/preview.png"
-    },
-    {
-      "name": "#U0418#U043d#U0441#U0442#U0440#U0443#U043c#U0435#U043d#U0442#U044b",
-      "icon": "catalog/#U0418#U043d#U0441#U0442#U0440#U0443#U043c#U0435#U043d#U0442#U044b/preview.png"
-    },
-    {
-      "name": "#U041d#U0430#U0432#U0438#U0433#U0430#U0446#U0438#U044f",
-      "icon": "catalog/#U041d#U0430#U0432#U0438#U0433#U0430#U0446#U0438#U044f/preview.png"
-    },
-    {
-      "name": "#U041f#U0440#U0438#U043b#U043e#U0436#U0435#U043d#U0438#U044f",
-      "icon": "catalog/#U041f#U0440#U0438#U043b#U043e#U0436#U0435#U043d#U0438#U044f/preview.png"
-    },
-    {
-      "name": "#U041f#U0440#U043e#U0438#U0433#U0440#U044b#U0432#U0430#U0442#U0435#U043b#U0438",
-      "icon": "catalog/#U041f#U0440#U043e#U0438#U0433#U0440#U044b#U0432#U0430#U0442#U0435#U043b#U0438/preview.png"
-    },
-    {
       "name": "Игры",
       "icon": "catalog/Игры/preview.png"
     },
@@ -48,37 +28,6 @@
     }
   ],
   "apps": [
-    {
-      "id": "u0418-u0433-u0440-u044b-minecraft",
-      "category": "#U0418#U0433#U0440#U044b",
-      "name": "Minecraft",
-      "short": "Пример отображения мода/игры",
-      "description": "Minecraft:\nкомпьютерная игра в жанре песочницы, где игрок исследует и изменяет процедурно генерируемый трёхмерный мир, полностью состоящий из кубов. Позволяет свободно строить, добывать ресурсы, сражаться с противниками и выполнять другие действия.",
-      "version": "",
-      "icon": "catalog/#U0418#U0433#U0440#U044b/Minecraft/preview.png",
-      "header": "catalog/#U0418#U0433#U0440#U044b/Minecraft/header.png",
-      "screenshots": [
-        "catalog/#U0418#U0433#U0440#U044b/Minecraft/screen-01.png",
-        "catalog/#U0418#U0433#U0440#U044b/Minecraft/screen-02.png",
-        "catalog/#U0418#U0433#U0440#U044b/Minecraft/screen-03.png"
-      ],
-      "vendors": [
-        {
-          "name": "J0R0N",
-          "avatar": "accounts/J0R0N/avatar.png",
-          "telegram_username": "J0R0N",
-          "version": "0.0",
-          "file": "catalog/#U0418#U0433#U0440#U044b/Minecraft/J0R0N/Minecraft_Pocket_Edition_1.0.9.1.apk"
-        },
-        {
-          "name": "John Doe",
-          "avatar": "accounts/John Doe/avatar.png",
-          "telegram_username": "john_doe",
-          "version": "1.0",
-          "file": "catalog/#U0418#U0433#U0440#U044b/Minecraft/John Doe/Minecraft_Pocket_Edition_1.0.9.1.apk"
-        }
-      ]
-    },
     {
       "id": "bad-piggies",
       "category": "Игры",
