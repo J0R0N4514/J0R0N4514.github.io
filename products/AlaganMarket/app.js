@@ -70,7 +70,7 @@ $("copy").onclick=copyCryptoAddress;function renderProfile(){
  $("profileStatus").textContent=isSupplier?"Поставщик":"Пользователь";
  $("publish").classList.toggle("hidden",!isSupplier);
  $("supplier").classList.toggle("hidden",isSupplier);
- $("publish").textContent="Опубликовать новое ↗";
+ $("publish").textContent="Опубликовать новое";
 }
 fetch("data/catalog.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
  apps=d.apps||fallback.apps;
