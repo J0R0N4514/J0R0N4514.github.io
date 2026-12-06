@@ -1,0 +1,206 @@
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="minecraft.net" resolutions="1x" timestamp="1796599167106">
+  <folder name="css">
+    <file name="site_global.css" crc="444006867"/>
+    <file name="about-alauncher.css" crc="4233893122" ref="about-alauncher"/>
+    <file name="downloads.css" crc="348094895" ref="downloads"/>
+    <file name="donate.css" crc="62354617" ref="donate"/>
+    <file name="index.css" crc="4265931313" ref="index"/>
+    <file name="get-minecraft.css" crc="431209868" ref="get-minecraft"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="museutils.js" crc="3939489907" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="museconfig.js" crc="3936894949" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="jquery.watch.js" crc="522499760" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="require.js" crc="4177726516" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="85124417" ref="index:donate"/>
+    <file name="webpro.js" crc="3856315280" ref="index"/>
+    <file name="musewpslideshow.js" crc="244150766" ref="index"/>
+    <file name="jquery.museoverlay.js" crc="3877667098" ref="index"/>
+    <file name="touchswipe.js" crc="3888935200" ref="index"/>
+  </folder>
+  <folder name="images">
+    <file name="stone.jpg" crc="483276194" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="logo.png" crc="4155015797" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft">
+      <caption webpage="index" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="dirt.jpg" crc="329450632" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate">
+      <caption webpage="index" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="stone2.jpg" crc="4035481180" ref="tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="screenshot01.jpg" crc="43555448" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="steve-u104-fr.png" crc="480770171" ref="index"/>
+    <file name="u346-4.png" crc="277587376" ref="index"/>
+    <file name="u347-4.png" crc="4087194124" ref="index"/>
+    <file name="blank.gif" crc="4208392903" ref="index"/>
+    <file name="screenshot02.jpg" crc="7737891" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="u335-4.png" crc="3871574171" ref="index"/>
+    <file name="u353-4.png" crc="4196032547" ref="index"/>
+    <file name="loading.gif" crc="3815509949" ref="index"/>
+    <file name="dirt1.jpg" crc="3984302233" ref="index:downloads:about-alauncher:donate:get-minecraft">
+      <caption webpage="index" alt=""/>
+      <caption webpage="about-alauncher" alt=""/>
+      <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="discord.png" crc="3925640901" ref="donate">
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="patreon.jpg" crc="3981376549" ref="donate">
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="steam.png" crc="51002536" ref="donate">
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="curseforge.jpg" crc="3874056928" ref="donate">
+      <caption webpage="donate" alt=""/>
+    </file>
+    <file name="villager.png" crc="325410108" ref="get-minecraft">
+      <caption webpage="get-minecraft" alt=""/>
+    </file>
+    <file name="steve.png" crc="175931483" ref="get-minecraft">
+      <caption webpage="get-minecraft" alt=""/>
+    </file>
+    <file name="minecraft1-u1308.png" crc="3930542342" ref="get-minecraft"/>
+    <file name="minecraft2-u1308-r.png" crc="325266780" ref="get-minecraft"/>
+    <file name="minecraft2-u1308-m.png" crc="4199783289" ref="get-minecraft"/>
+    <file name="all1-u1385.png" crc="494558552" ref="get-minecraft"/>
+    <file name="all2-u1385-r.png" crc="151705646" ref="get-minecraft"/>
+    <file name="all2-u1385-m.png" crc="402049747" ref="get-minecraft"/>
+    <file name="legends1-u1270.png" crc="6861470" ref="get-minecraft"/>
+    <file name="legends2-u1270-r.png" crc="62299323" ref="get-minecraft"/>
+    <file name="legends2-u1270-m.png" crc="364679124" ref="get-minecraft"/>
+    <file name="dungeons1-u1329.png" crc="4090325730" ref="get-minecraft"/>
+    <file name="dungeons2-u1329-r.png" crc="126511035" ref="get-minecraft"/>
+    <file name="dungeons2-u1329-m.png" crc="4225101459" ref="get-minecraft"/>
+    <file name="dungeons_ii_1-u1463.png" crc="4037634978" ref="get-minecraft"/>
+    <file name="dungeons_ii_2-u1463-r.png" crc="4182289806" ref="get-minecraft"/>
+    <file name="dungeons_ii_2-u1463-m.png" crc="4022463730" ref="get-minecraft"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="about-alauncher.css" crc="4090423743" ref="tablet>about-alauncher"/>
+      <file name="downloads.css" crc="3917823153" ref="tablet>downloads"/>
+      <file name="index.css" crc="253643787" ref="tablet>index"/>
+      <file name="donate.css" crc="389550474" ref="tablet>donate"/>
+    </folder>
+    <file name="index.html" crc="148896363" seo="true" mt="1796591508795" redirect="true"/>
+    <file name="downloads.html" crc="4894150" seo="true" mt="1796591524521" redirect="true"/>
+    <file name="about-alauncher.html" crc="3904834242" seo="true" mt="1796591535252" redirect="true"/>
+    <file name="donate.html" crc="4130597060" seo="true" mt="1796591548814" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="index.css" crc="424725829" ref="phone>index"/>
+      <file name="donate.css" crc="4074718545" ref="phone>donate"/>
+      <file name="downloads.css" crc="4022710767" ref="phone>downloads"/>
+      <file name="about-alauncher.css" crc="487800675" ref="phone>about-alauncher"/>
+    </folder>
+    <file name="index.html" crc="4157201298" seo="true" mt="1796591496263" redirect="true"/>
+    <file name="downloads.html" crc="3926525014" seo="true" mt="1796591496298" redirect="true"/>
+    <file name="about-alauncher.html" crc="391870639" seo="true" mt="1796591496345" redirect="true"/>
+    <file name="donate.html" crc="3916565754" seo="true" mt="1796591496391" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="294765468" seo="true" mt="1796599113208" redirect="true"/>
+  <file name="downloads.html" crc="3974717690" seo="true" mt="1796593350823" redirect="true"/>
+  <file name="about-alauncher.html" crc="4134708474" seo="true" mt="1796593356792" redirect="true"/>
+  <file name="donate.html" crc="243516418" seo="true" mt="1796593435113" redirect="true"/>
+  <file name="get-minecraft.html" crc="426969436" seo="true" mt="1796598995276" redirect="true"/>
+</manifest>

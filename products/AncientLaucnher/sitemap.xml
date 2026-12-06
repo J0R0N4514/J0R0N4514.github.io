@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://minecraft.net/index.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://minecraft.net/phone/index.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 960px)" href="http://minecraft.net/tablet/index.html"/>
+    <image:image>
+      <image:loc>http://minecraft.net/images/screenshot01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>http://minecraft.net/images/screenshot02.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>http://minecraft.net/downloads.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://minecraft.net/phone/downloads.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 960px)" href="http://minecraft.net/tablet/downloads.html"/>
+  </url>
+  <url>
+    <loc>http://minecraft.net/about-alauncher.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://minecraft.net/phone/about-alauncher.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 960px)" href="http://minecraft.net/tablet/about-alauncher.html"/>
+  </url>
+  <url>
+    <loc>http://minecraft.net/donate.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://minecraft.net/phone/donate.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 960px)" href="http://minecraft.net/tablet/donate.html"/>
+  </url>
+  <url>
+    <loc>http://minecraft.net/get-minecraft.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
