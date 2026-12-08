@@ -1,11 +1,11 @@
-<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="minecraft.net" resolutions="1x" timestamp="1796663180280">
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="minecraft.net" resolutions="1x" timestamp="1796736490864">
   <folder name="css">
     <file name="site_global.css" crc="444006867"/>
     <file name="about-alauncher.css" crc="4233893122" ref="about-alauncher"/>
     <file name="downloads.css" crc="132634688" ref="downloads"/>
     <file name="donate.css" crc="62354617" ref="donate"/>
     <file name="index.css" crc="4265931313" ref="index"/>
-    <file name="get-minecraft.css" crc="431209868" ref="get-minecraft"/>
+    <file name="get-minecraft.css" crc="185119275" ref="get-minecraft"/>
   </folder>
   <folder name="scripts">
     <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft"/>
@@ -27,54 +27,46 @@
       <caption webpage="index" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
-      <caption webpage="about-alauncher" alt=""/>
-      <caption webpage="about-alauncher" alt=""/>
       <caption webpage="downloads" alt=""/>
       <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
-      <caption webpage="donate" alt=""/>
-      <caption webpage="donate" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
     </file>
     <file name="logo.png" crc="4155015797" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate:tablet>index:tablet>downloads:tablet>about-alauncher:tablet>donate:index:downloads:about-alauncher:donate:get-minecraft">
       <caption webpage="index" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
-      <caption webpage="about-alauncher" alt=""/>
-      <caption webpage="about-alauncher" alt=""/>
       <caption webpage="downloads" alt=""/>
-      <caption webpage="donate" alt=""/>
-      <caption webpage="donate" alt=""/>
-      <caption webpage="donate" alt=""/>
       <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
     </file>
     <file name="dirt.jpg" crc="329450632" ref="phone>index:phone>downloads:phone>about-alauncher:phone>donate">
       <caption webpage="index" alt=""/>
@@ -91,28 +83,26 @@
       <caption webpage="about-alauncher" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
-      <caption webpage="about-alauncher" alt=""/>
       <caption webpage="downloads" alt=""/>
       <caption webpage="downloads" alt=""/>
       <caption webpage="downloads" alt=""/>
       <caption webpage="downloads" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="get-minecraft" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
       <caption webpage="donate" alt=""/>
-      <caption webpage="donate" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
-      <caption webpage="get-minecraft" alt=""/>
     </file>
     <file name="screenshot01.jpg" crc="43555448" seo="true" ref="index">
       <caption webpage="index" alt=""/>
@@ -132,8 +122,8 @@
       <caption webpage="index" alt=""/>
       <caption webpage="about-alauncher" alt=""/>
       <caption webpage="downloads" alt=""/>
-      <caption webpage="donate" alt=""/>
       <caption webpage="get-minecraft" alt=""/>
+      <caption webpage="donate" alt=""/>
     </file>
     <file name="discord.png" crc="3925640901" ref="donate">
       <caption webpage="donate" alt=""/>
@@ -168,6 +158,11 @@
     <file name="dungeons_ii_1-u1463.png" crc="4037634978" ref="get-minecraft"/>
     <file name="dungeons_ii_2-u1463-r.png" crc="4182289806" ref="get-minecraft"/>
     <file name="dungeons_ii_2-u1463-m.png" crc="4022463730" ref="get-minecraft"/>
+    <file name="ancient-launcher-favicon.ico" crc="4052198030" ref="index"/>
+    <file name="downloads-favicon.ico" crc="4052198030" ref="downloads"/>
+    <file name="about-alauncher-favicon.ico" crc="4052198030" ref="about-alauncher"/>
+    <file name="donate-favicon.ico" crc="4052198030" ref="donate"/>
+    <file name="get-minecraft-favicon.ico" crc="4052198030" ref="get-minecraft"/>
   </folder>
   <folder name="tablet">
     <folder name="css">
@@ -193,9 +188,9 @@
     <file name="about-alauncher.html" crc="391870639" seo="true" mt="1796591496345" redirect="true"/>
     <file name="donate.html" crc="3916565754" seo="true" mt="1796591496391" redirect="true"/>
   </folder>
-  <file name="index.html" crc="294765468" seo="true" mt="1796599113208" redirect="true"/>
-  <file name="downloads.html" crc="3986538098" seo="true" mt="1796663091593" redirect="true"/>
-  <file name="about-alauncher.html" crc="4134708474" seo="true" mt="1796593356792" redirect="true"/>
-  <file name="donate.html" crc="243516418" seo="true" mt="1796593435113" redirect="true"/>
-  <file name="get-minecraft.html" crc="426969436" seo="true" mt="1796598995276" redirect="true"/>
+  <file name="index.html" crc="4162830976" seo="true" mt="1796736406320" redirect="true"/>
+  <file name="downloads.html" crc="4206500219" seo="true" mt="1796736426120" redirect="true"/>
+  <file name="about-alauncher.html" crc="3889474864" seo="true" mt="1796736441846" redirect="true"/>
+  <file name="donate.html" crc="374170211" seo="true" mt="1796736456744" redirect="true"/>
+  <file name="get-minecraft.html" crc="4237747219" seo="true" mt="1796736471822" redirect="true"/>
 </manifest>
