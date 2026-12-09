@@ -1,4 +1,4 @@
-<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1796736251268">
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1796810313592">
   <folder name="css">
     <file name="site_global.css" crc="444006867"/>
     <file name="joronsupport.css" crc="390011090" ref="joronsupport"/>
@@ -9,7 +9,7 @@
     <file name="index.css" crc="3883549212" ref="index"/>
     <file name="contacts.css" crc="417409860" ref="contacts"/>
     <file name="support.css" crc="3886219905" ref="support"/>
-    <file name="j0r0n-s-source-tools.css" crc="4261454299" ref="j0r0n-s-source-tools"/>
+    <file name="j0r0n-s-source-tools.css" crc="4187104783" ref="j0r0n-s-source-tools"/>
   </folder>
   <folder name="scripts">
     <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
@@ -209,5 +209,5 @@
   <file name="source-screenshots.html" crc="443572298" seo="true" mt="1795580144694" redirect="true"/>
   <file name="projects.html" crc="4006831868" seo="true" mt="1796584714155" redirect="true"/>
   <file name="joronsupport.html" crc="462129367" seo="true" mt="1796585690447" redirect="true"/>
-  <file name="j0r0n-s-source-tools.html" crc="424357780" seo="true" mt="1796736208472" redirect="true"/>
+  <file name="j0r0n-s-source-tools.html" crc="480000143" seo="true" mt="1796810116879" redirect="true"/>
 </manifest>
