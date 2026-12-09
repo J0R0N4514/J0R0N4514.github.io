@@ -1,10 +1,10 @@
-<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1796810313592">
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1796836619271">
   <folder name="css">
     <file name="site_global.css" crc="444006867"/>
     <file name="joronsupport.css" crc="390011090" ref="joronsupport"/>
     <file name="source-screenshots.css" crc="173753540" ref="source-screenshots"/>
     <file name="pn-blog.css" crc="3871212167" ref="pn-blog"/>
-    <file name="projects.css" crc="3863096096" ref="projects"/>
+    <file name="projects.css" crc="65633736" ref="projects"/>
     <file name="information.css" crc="141156832" ref="information"/>
     <file name="index.css" crc="3883549212" ref="index"/>
     <file name="contacts.css" crc="417409860" ref="contacts"/>
@@ -43,13 +43,13 @@
     <file name="social_steam-u1824-fr.jpg" crc="4069554226" ref="phone>joronsupport"/>
     <file name="support-favicon.ico" crc="4112846462" ref="phone>support:support"/>
     <file name="logo_mini.png" crc="4088450834" ref="phone>support:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport">
+      <caption webpage="information" alt=""/>
+      <caption webpage="j0r0n-s-source-tools" alt=""/>
+      <caption webpage="projects" alt=""/>
       <caption webpage="contacts" alt=""/>
+      <caption webpage="index" alt=""/>
       <caption webpage="support" alt=""/>
       <caption webpage="source-screenshots" alt=""/>
-      <caption webpage="projects" alt=""/>
-      <caption webpage="j0r0n-s-source-tools" alt=""/>
-      <caption webpage="index" alt=""/>
-      <caption webpage="information" alt=""/>
     </file>
     <file name="sandwitch.png" crc="3786551148" ref="phone>support:phone>contacts:phone>information:phone>source-screenshots:phone>j0r0n-s-source-tools">
       <caption webpage="source-screenshots" alt=""/>
@@ -135,6 +135,7 @@
     </file>
     <file name="logo_mini_lighting.png" crc="3955073021" ref="index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport">
       <caption webpage="index" alt=""/>
+      <caption webpage="projects" alt=""/>
     </file>
     <file name="background_buttom.jpg" crc="3969380244" ref="index:support:pn-blog:contacts:information:source-screenshots:joronsupport">
       <caption webpage="contacts" alt=""/>
@@ -178,6 +179,9 @@
     </file>
     <file name="icon_multilingo2-u2501.png" crc="4066268925" ref="j0r0n-s-source-tools"/>
     <file name="icon_scapeeditor-u2528.png" crc="91390210" ref="j0r0n-s-source-tools"/>
+    <file name="ancient_launcher.jpg" crc="4145322149" ref="projects">
+      <caption webpage="projects" alt=""/>
+    </file>
   </folder>
   <folder name="phone">
     <folder name="css">
@@ -207,7 +211,7 @@
   <file name="contacts.html" crc="3886215209" seo="true" mt="1795580144694" redirect="true"/>
   <file name="information.html" crc="3925000563" seo="true" mt="1795580144694" redirect="true"/>
   <file name="source-screenshots.html" crc="443572298" seo="true" mt="1795580144694" redirect="true"/>
-  <file name="projects.html" crc="4006831868" seo="true" mt="1796584714155" redirect="true"/>
+  <file name="projects.html" crc="518789104" seo="true" mt="1796836617430" redirect="true"/>
   <file name="joronsupport.html" crc="462129367" seo="true" mt="1796585690447" redirect="true"/>
   <file name="j0r0n-s-source-tools.html" crc="480000143" seo="true" mt="1796810116879" redirect="true"/>
 </manifest>

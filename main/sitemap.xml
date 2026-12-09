@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>http://test.ru/projects.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/projects.html"/>
