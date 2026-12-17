@@ -1,24 +1,33 @@
-<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1796836619271">
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="test.ru" resolutions="1x" timestamp="1797472930204">
   <folder name="css">
     <file name="site_global.css" crc="444006867"/>
     <file name="joronsupport.css" crc="390011090" ref="joronsupport"/>
     <file name="source-screenshots.css" crc="173753540" ref="source-screenshots"/>
     <file name="pn-blog.css" crc="3871212167" ref="pn-blog"/>
-    <file name="projects.css" crc="65633736" ref="projects"/>
+    <file name="projects.css" crc="4281174791" ref="projects"/>
     <file name="information.css" crc="141156832" ref="information"/>
     <file name="index.css" crc="3883549212" ref="index"/>
     <file name="contacts.css" crc="417409860" ref="contacts"/>
     <file name="support.css" crc="3886219905" ref="support"/>
     <file name="j0r0n-s-source-tools.css" crc="4187104783" ref="j0r0n-s-source-tools"/>
+    <file name="levelups.css" crc="404886752" ref="levelups"/>
+    <file name="lostmaps.css" crc="270814771" ref="lostmaps"/>
+    <file name="xluminetrics.css" crc="4158287942" ref="xluminetrics"/>
+    <file name="communityupdate.css" crc="3629497" ref="communityupdate"/>
+    <file name="funmaps.css" crc="475971599" ref="funmaps"/>
   </folder>
   <folder name="scripts">
-    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
-    <file name="museutils.js" crc="3939489907" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
-    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
-    <file name="museconfig.js" crc="3936894949" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
-    <file name="jquery.watch.js" crc="522499760" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
-    <file name="require.js" crc="4177726516" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="museutils.js" crc="3939489907" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="museconfig.js" crc="3936894949" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="jquery.watch.js" crc="522499760" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="require.js" crc="4177726516" ref="phone>index:phone>joronsupport:phone>support:phone>pn-blog:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools:levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
     <file name="jquery.musepolyfill.bgsize.js" crc="85124417" ref="phone>joronsupport:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport:j0r0n-s-source-tools"/>
+    <file name="webpro.js" crc="3856315280" ref="levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="musewpslideshow.js" crc="244150766" ref="levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="jquery.museoverlay.js" crc="3877667098" ref="levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="touchswipe.js" crc="3888935200" ref="levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
   </folder>
   <folder name="images">
     <file name="index-favicon.ico" crc="4112846462" ref="phone>index:index"/>
@@ -44,12 +53,12 @@
     <file name="support-favicon.ico" crc="4112846462" ref="phone>support:support"/>
     <file name="logo_mini.png" crc="4088450834" ref="phone>support:phone>contacts:phone>information:phone>source-screenshots:phone>projects:phone>j0r0n-s-source-tools:index:support:pn-blog:contacts:information:source-screenshots:projects:joronsupport">
       <caption webpage="information" alt=""/>
+      <caption webpage="source-screenshots" alt=""/>
+      <caption webpage="support" alt=""/>
       <caption webpage="j0r0n-s-source-tools" alt=""/>
+      <caption webpage="index" alt=""/>
       <caption webpage="projects" alt=""/>
       <caption webpage="contacts" alt=""/>
-      <caption webpage="index" alt=""/>
-      <caption webpage="support" alt=""/>
-      <caption webpage="source-screenshots" alt=""/>
     </file>
     <file name="sandwitch.png" crc="3786551148" ref="phone>support:phone>contacts:phone>information:phone>source-screenshots:phone>j0r0n-s-source-tools">
       <caption webpage="source-screenshots" alt=""/>
@@ -149,8 +158,13 @@
     <file name="payicon_bitcoin.jpg" crc="3802511276" ref="support">
       <caption webpage="support" alt=""/>
     </file>
-    <file name="background_black_loop.jpg" crc="463909750" ref="projects">
+    <file name="background_black_loop.jpg" crc="463909750" ref="projects:levelups:xluminetrics:funmaps:lostmaps:communityupdate">
+      <caption webpage="lostmaps" alt=""/>
+      <caption webpage="xluminetrics" alt=""/>
       <caption webpage="projects" alt=""/>
+      <caption webpage="communityupdate" alt=""/>
+      <caption webpage="funmaps" alt=""/>
+      <caption webpage="levelups" alt=""/>
     </file>
     <file name="social_facebook-u1534.png" crc="208853224" ref="joronsupport"/>
     <file name="social_facebook-u1534-r.png" crc="3829162992" ref="joronsupport"/>
@@ -182,6 +196,127 @@
     <file name="ancient_launcher.jpg" crc="4145322149" ref="projects">
       <caption webpage="projects" alt=""/>
     </file>
+    <file name="levelups-favicon.ico" crc="4112846462" ref="levelups"/>
+    <file name="20261205022116_1-crop-u2861.jpg" crc="379337204" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="blank.gif" crc="4208392903" ref="levelups:funmaps:lostmaps:communityupdate"/>
+    <file name="20260505175027_1-crop-u2857.jpg" crc="3980763471" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="photo_10_2026-12-17_04-16-10-crop-u2859.jpg" crc="409613761" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="20261205022116_186x49.jpg" crc="66947318" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="20260505175027_186x49.jpg" crc="46910759" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="photo_8_2026-12-17_04-16-10.jpg" crc="89679960" seo="true" ref="levelups">
+      <caption webpage="levelups" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="levelups:xluminetrics:funmaps:lostmaps:communityupdate"/>
+    <file name="xluminetrics-favicon.ico" crc="4112846462" ref="xluminetrics"/>
+    <file name="funmaps-favicon.ico" crc="4112846462" ref="funmaps"/>
+    <file name="b_construct-crop-u4114.jpg" crc="420656273" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20241216103131_1-crop-u3192.jpg" crc="4221447234" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20250404001844_1-crop-u4047.jpg" crc="4188455273" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20251018174814_1-crop-u4067.jpg" crc="4057275642" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="img_20260112_005057_893-crop-u4087.jpg" crc="434914936" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="b_construct-crop-u4120.jpg" crc="4115592722" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20241216103131_1-crop-u3208.jpg" crc="343694089" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20250404001844_1-crop-u4053.jpg" crc="447081116" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="20251018174814_1-crop-u4073.jpg" crc="4194590526" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="img_20260112_005057_893-crop-u4093.jpg" crc="3802752660" seo="true" ref="funmaps">
+      <caption webpage="funmaps" alt=""/>
+    </file>
+    <file name="lostmaps-favicon.ico" crc="4112846462" ref="lostmaps"/>
+    <file name="6-1-crop-u3275.jpg" crc="3775096105" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="8-1-crop-u3929.jpg" crc="4060790118" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="5-1-crop-u3949.jpg" crc="159427089" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="4-1-crop-u3969.jpg" crc="135981505" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="1-1-crop-u3989.jpg" crc="512713057" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="6-1-crop-u3260.jpg" crc="498905561" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="8-1-crop-u3935.jpg" crc="3882259099" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="5-1-crop-u3955.jpg" crc="4022396749" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="4-1-crop-u3975.jpg" crc="4099361487" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="1-1-crop-u3995.jpg" crc="57439414" seo="true" ref="lostmaps">
+      <caption webpage="lostmaps" alt=""/>
+    </file>
+    <file name="communityupdate-favicon.ico" crc="4112846462" ref="communityupdate"/>
+    <file name="20260419144244_1-crop-u3686.jpg" crc="367122751" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419144312_1-crop-u3706.jpg" crc="4126554459" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419144451_1-crop-u3766.jpg" crc="4214914181" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260509045015_1-crop-u3611.jpg" crc="3921727918" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="1-crop-u3863.jpg" crc="234739712" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419150050_1-crop-u3591.jpg" crc="3798704698" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419144244_1-crop-u3692.jpg" crc="3791711913" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419144312_1-crop-u3712.jpg" crc="4040343035" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419144451_1-crop-u3772.jpg" crc="3939016736" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260509045015_1-crop-u3617.jpg" crc="4272293855" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="1-crop-u3872.jpg" crc="4214995885" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
+    <file name="20260419150050_1-crop-u3597.jpg" crc="4057527218" seo="true" ref="communityupdate">
+      <caption webpage="communityupdate" alt=""/>
+    </file>
   </folder>
   <folder name="phone">
     <folder name="css">
@@ -211,7 +346,12 @@
   <file name="contacts.html" crc="3886215209" seo="true" mt="1795580144694" redirect="true"/>
   <file name="information.html" crc="3925000563" seo="true" mt="1795580144694" redirect="true"/>
   <file name="source-screenshots.html" crc="443572298" seo="true" mt="1795580144694" redirect="true"/>
-  <file name="projects.html" crc="518789104" seo="true" mt="1796836617430" redirect="true"/>
+  <file name="projects.html" crc="4244820408" seo="true" mt="1797472094486" redirect="true"/>
   <file name="joronsupport.html" crc="462129367" seo="true" mt="1796585690447" redirect="true"/>
   <file name="j0r0n-s-source-tools.html" crc="480000143" seo="true" mt="1796810116879" redirect="true"/>
+  <file name="levelups.html" crc="3790483248" seo="true" mt="1797466698016" redirect="true"/>
+  <file name="xluminetrics.html" crc="58867593" seo="true" mt="1797472178329" redirect="true"/>
+  <file name="funmaps.html" crc="229881288" seo="true" mt="1797472850288" redirect="true"/>
+  <file name="lostmaps.html" crc="240127823" seo="true" mt="1797472038213" redirect="true"/>
+  <file name="communityupdate.html" crc="426275840" seo="true" mt="1797471204497" redirect="true"/>
 </manifest>
