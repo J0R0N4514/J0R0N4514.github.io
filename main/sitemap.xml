@@ -7,6 +7,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://test.ru/phone/xluminetrics-game-engine.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://test.ru/projects.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/projects.html"/>
+  </url>
+  <url>
     <loc>http://test.ru/support.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -42,11 +55,10 @@
     <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/source-screenshots.html"/>
   </url>
   <url>
-    <loc>http://test.ru/projects.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>http://test.ru/phone/ancientlauncher.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/projects.html"/>
   </url>
   <url>
     <loc>http://test.ru/joronsupport.html</loc>
@@ -64,9 +76,10 @@
   </url>
   <url>
     <loc>http://test.ru/levelups.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/levelups.html"/>
     <image:image>
       <image:loc>http://test.ru/images/20261205022116_1-crop-u2861.jpg</image:loc>
     </image:image>
@@ -94,9 +107,10 @@
   </url>
   <url>
     <loc>http://test.ru/funmaps.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/funmaps.html"/>
     <image:image>
       <image:loc>http://test.ru/images/b_construct-crop-u4114.jpg</image:loc>
     </image:image>
@@ -130,9 +144,10 @@
   </url>
   <url>
     <loc>http://test.ru/lostmaps.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/lostmaps.html"/>
     <image:image>
       <image:loc>http://test.ru/images/6-1-crop-u3275.jpg</image:loc>
     </image:image>
@@ -166,9 +181,10 @@
   </url>
   <url>
     <loc>http://test.ru/communityupdate.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 370px)" href="http://test.ru/phone/communityupdate.html"/>
     <image:image>
       <image:loc>http://test.ru/images/20260419144244_1-crop-u3686.jpg</image:loc>
     </image:image>

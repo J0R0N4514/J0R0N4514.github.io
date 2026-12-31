@@ -7,18 +7,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   
   <script type="text/javascript">
-   // Update the 'nojs'/'js' class on the html node
+   // Redirect to phone/tablet as necessary
+(function(c,b,d){var a=function(){if(navigator.maxTouchPoints>1)return!0;if(window.matchMedia&&window.matchMedia("(-moz-touch-enabled)").matches)return!0;for(var a=["Webkit","Moz","O","ms","Khtml"],b=0,c=a.length;b<c;b++){var d=a[b]+"MaxTouchPoints";if(d in navigator&&navigator[d])return!0}try{return document.createEvent("TouchEvent"),!0}catch(f){}return!1}(),f=function(a){a+="=";for(var b=document.cookie.split(";"),c=0;c<b.length;c++){for(var d=b[c];d.charAt(0)==" ";)d=d.substring(1,d.length);if(d.indexOf(a)==
+0)return d.substring(a.length,d.length)}return null};if(f("inbrowserediting")!="true"){var h,f=f("devicelock");f=="phone"&&d?h=d:f=="tablet"&&b&&(h=b);if(f!=c&&!h)if(window.matchMedia)window.matchMedia("(max-device-width: 415px)").matches&&d?h=d:window.matchMedia("(max-device-width: 960px)").matches&&b&&a&&(h=b);else{var c=Math.min(screen.width,screen.height)/(window.devicePixelRatio||1),f=window.screen.systemXDPI||0,g=window.screen.systemYDPI||0,f=f>0&&g>0?Math.min(screen.width/f,screen.height/g):
+0;(c<=370||f!=0&&f<=3)&&d?h=d:c<=960&&b&&a&&(h=b)}if(h)b=document.location.search||"",d=document.location.hash||"",document.write('<style type="text/css">body {visibility:hidden}</style>'),document.location=h+b+d}})("desktop","","phone/funmaps.html");
+
+// Update the 'nojs'/'js' class on the html node
 document.documentElement.className = document.documentElement.className.replace(/\bnojs\b/g, 'js');
 
 // Check that all required assets are uploaded and up-to-date
 if(typeof Muse == "undefined") window.Muse = {}; window.Muse.assets = {"required":["museutils.js", "museconfig.js", "jquery.watch.js", "require.js", "webpro.js", "musewpslideshow.js", "jquery.museoverlay.js", "touchswipe.js", "funmaps.css"], "outOfDate":[]};
 </script>
   
-  <link rel="shortcut icon" href="images/funmaps-favicon.ico?crc=4112846462"/>
+  <link media="only screen and (max-width: 370px)" rel="alternate" href="http://test.ru/phone/funmaps.html"/>
+  <link rel="shortcut icon" href="images/funmaps-favicon.ico?crc=4014604376"/>
   <title>Проекты</title>
   <!-- CSS -->
   <link rel="stylesheet" type="text/css" href="css/site_global.css?crc=444006867"/>
-  <link rel="stylesheet" type="text/css" href="css/funmaps.css?crc=475971599" id="pagesheet"/>
+  <link rel="stylesheet" type="text/css" href="css/funmaps.css?crc=4178400862" id="pagesheet"/>
    </head>
  <body>
 
@@ -49,16 +55,16 @@ if(typeof Muse == "undefined") window.Muse = {}; window.Muse.assets = {"required
        <div class="popup_anchor allow_click_through colelem" data-col-pos="0" id="u3187popup">
         <div class="SlideShowContentPanel clearfix" data-col-pos="0" id="u3187"><!-- stack box -->
          <div class="SSSlide clip_frame grpelem" data-col-pos="0" id="u4114"><!-- image -->
-          <img class="block ImageInclude" data-col-pos="0" id="u4114_img" data-src="images/b_construct-crop-u4114.jpg?crc=420656273" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
+          <img class="block ImageInclude" data-col-pos="0" id="u4114_img" data-src="images/b_construct-crop-u4114.jpg?crc=4238685613" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
          </div>
          <div class="SSSlide invi clip_frame grpelem" data-col-pos="1" id="u3192"><!-- image -->
-          <img class="block ImageInclude" data-col-pos="1" id="u3192_img" data-src="images/20241216103131_1-crop-u3192.jpg?crc=4221447234" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
+          <img class="block ImageInclude" data-col-pos="1" id="u3192_img" data-src="images/20241216103131_1-crop-u3192.jpg?crc=57347347" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
          </div>
          <div class="SSSlide invi clip_frame grpelem" data-col-pos="2" id="u4047"><!-- image -->
-          <img class="block ImageInclude" data-col-pos="2" id="u4047_img" data-src="images/20250404001844_1-crop-u4047.jpg?crc=4188455273" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
+          <img class="block ImageInclude" data-col-pos="2" id="u4047_img" data-src="images/20250404001844_1-crop-u4047.jpg?crc=46355393" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
          </div>
          <div class="SSSlide invi clip_frame grpelem" data-col-pos="3" id="u4067"><!-- image -->
-          <img class="block ImageInclude" data-col-pos="3" id="u4067_img" data-src="images/20251018174814_1-crop-u4067.jpg?crc=4057275642" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
+          <img class="block ImageInclude" data-col-pos="3" id="u4067_img" data-src="images/20251018174814_1-crop-u4067.jpg?crc=4012834350" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
          </div>
          <div class="SSSlide invi clip_frame grpelem" data-col-pos="4" id="u4087"><!-- image -->
           <img class="block ImageInclude" data-col-pos="4" id="u4087_img" data-src="images/img_20260112_005057_893-crop-u4087.jpg?crc=434914936" src="images/blank.gif?crc=4208392903" alt="" data-heightwidthratio="0.5463258785942492" data-image-width="939" data-image-height="513"/>
@@ -69,16 +75,16 @@ if(typeof Muse == "undefined") window.Muse = {}; window.Muse.assets = {"required
         <div class="popup_anchor allow_click_through grpelem" data-col-pos="1" id="u3203popup">
          <div class="SSSlideLinks shadow rounded-corners clearfix" data-col-pos="1" id="u3203" data-height-width-ratio="0.0998927457098284"><!-- horizontal-rows box -->
           <div class="SSSlideLink clip_frame grpelem" data-col-pos="0" id="u4120"><!-- image -->
-           <img class="block" data-col-pos="0" id="u4120_img" src="images/b_construct-crop-u4120.jpg?crc=4115592722" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
+           <img class="block" data-col-pos="0" id="u4120_img" src="images/b_construct-crop-u4120.jpg?crc=3866471026" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
           </div>
           <div class="SSSlideLink clip_frame grpelem" data-col-pos="1" id="u3208"><!-- image -->
-           <img class="block" data-col-pos="1" id="u3208_img" src="images/20241216103131_1-crop-u3208.jpg?crc=343694089" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
+           <img class="block" data-col-pos="1" id="u3208_img" src="images/20241216103131_1-crop-u3208.jpg?crc=4032327578" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
           </div>
           <div class="SSSlideLink clip_frame grpelem" data-col-pos="2" id="u4053"><!-- image -->
-           <img class="block" data-col-pos="2" id="u4053_img" src="images/20250404001844_1-crop-u4053.jpg?crc=447081116" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
+           <img class="block" data-col-pos="2" id="u4053_img" src="images/20250404001844_1-crop-u4053.jpg?crc=24547724" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
           </div>
           <div class="SSSlideLink clip_frame grpelem" data-col-pos="3" id="u4073"><!-- image -->
-           <img class="block" data-col-pos="3" id="u4073_img" src="images/20251018174814_1-crop-u4073.jpg?crc=4194590526" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
+           <img class="block" data-col-pos="3" id="u4073_img" src="images/20251018174814_1-crop-u4073.jpg?crc=24543948" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
           </div>
           <div class="SSSlideLink clip_frame grpelem" data-col-pos="4" id="u4093"><!-- image -->
            <img class="block" data-col-pos="4" id="u4093_img" src="images/img_20260112_005057_893-crop-u4093.jpg?crc=3802752660" alt="" data-heightwidthratio="0.7558139534883721" data-image-width="86" data-image-height="65"/>
